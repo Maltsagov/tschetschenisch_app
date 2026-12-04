@@ -1,0 +1,586 @@
+{
+  "titel": "Чорпа – Suppe kochen",
+  "hinweis": "Alle Sätze sind ungeprüft (von Claude nach der Grammatik gebaut). Plan: claude/13_aufgaben_struktur.md",
+  "tipps": {
+    "Дас": "Papa (er tut etwas)",
+    "Нанас": "Mama (sie tut etwas)",
+    "Хедас": "Хеда (sie tut etwas)",
+    "Вахас": "Ваха (er tut etwas)",
+    "жижиг": "Fleisch",
+    "деара": "hat gebracht (д-Form)",
+    "хох": "Zwiebel",
+    "жӀонк": "Karotte",
+    "картол": "Kartoffel",
+    "цосту": "schneidet",
+    "дечиг": "Brennholz",
+    "кхерч": "Ofen",
+    "чу": "in … hinein (steht nach dem Wort)",
+    "кхуссу": "wirft",
+    "яй": "Kochtopf",
+    "хи": "Wasser",
+    "дутту": "gießt (д-Form)",
+    "туьха": "Salz",
+    "туьйсу": "streut",
+    "чорпа": "Suppe",
+    "кхехка": "kocht, blubbert",
+    "кийча": "fertig",
+    "ю": "ist (й-Form)",
+    "а": "und (steht nach jedem Wort)",
+    "Papa": "Дас",
+    "Mama": "Нанас",
+    "Хеда": "Хедас",
+    "Ваха": "Вахас",
+    "hat": "steckt in деара",
+    "Fleisch": "жижиг",
+    "gebracht": "деара",
+    "wirft": "кхуссу",
+    "Holz": "дечиг",
+    "in": "чу (steht nach dem Wort)",
+    "Ofen": "кхерч",
+    "Zwiebel": "хох",
+    "Karotte": "жӀонк",
+    "Kartoffel": "картол",
+    "und": "а (nach jedem Wort)",
+    "Topf": "яй",
+    "Salz": "туьха",
+    "streut": "туьйсу",
+    "Suppe": "чорпа",
+    "kocht": "кхехка",
+    "Wasser": "хи",
+    "gießt": "дутту",
+    "schneidet": "цосту",
+    "Ӏайгаш": "Löffel (Mehrzahl)",
+    "стол": "Tisch",
+    "тӀе": "auf … (steht nach dem Wort)",
+    "туьллу": "legt",
+    "бошхепаш": "Teller (Mehrzahl)",
+    "ютту": "füllt (й-Form, unsicher)",
+    "Вай": "wir (du und ich)",
+    "legt": "туьллу",
+    "Löffel": "Ӏайгаш",
+    "auf": "тӀе (steht nach dem Wort)",
+    "Tisch": "стол",
+    "Teller": "бошхепаш",
+    "füllt": "ютту",
+    "Wir": "вай",
+    "essen": "йоу",
+    "leckere": "чоме",
+    "чоме": "lecker (Wörterbuch Govzalla: вкусный)",
+    "йоу": "isst (й-Form von яа, Govzalla)",
+    "кего": "umrühren (Govzalla: помешивать)"
+  },
+  "teile": {
+    "A": {
+      "titel": "Teil 1: Alles vorbereiten",
+      "schritte": [
+        {
+          "typ": "karte",
+          "bild": "bilder/lebensmittel/fleisch.png",
+          "wort": "жижиг",
+          "deutsch": "Fleisch",
+          "klasse": "д / д",
+          "mehrzahl": "жижигаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/gemuese/zwiebel.png",
+          "wort": "хох",
+          "deutsch": "Zwiebel",
+          "klasse": "б / д",
+          "mehrzahl": "хохаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/gemuese/karotte.png",
+          "wort": "жӀонк",
+          "deutsch": "Karotte",
+          "klasse": "д / д",
+          "mehrzahl": "жӀонкаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/gemuese/kartoffel.png",
+          "wort": "картол",
+          "deutsch": "Kartoffel",
+          "klasse": "й / й",
+          "mehrzahl": "картолаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/kueche/kuechenmesser.png",
+          "wort": "урс",
+          "deutsch": "Messer",
+          "klasse": "д / д",
+          "mehrzahl": "арсаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "story_suppe/brennholz.png",
+          "wort": "дечиг",
+          "deutsch": "Brennholz",
+          "klasse": "д / д"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/kueche/herd.png",
+          "wort": "кхерч",
+          "deutsch": "Ofen, Herd",
+          "klasse": "б / б",
+          "mehrzahl": "кхерчаш"
+        },
+        {
+          "nr": "A1",
+          "typ": "wortbank",
+          "szene": "01b",
+          "richtung": "tsch_de",
+          "text": "Дас жижиг деара.",
+          "loesung": [
+            "Papa",
+            "hat",
+            "Fleisch",
+            "gebracht"
+          ],
+          "ablenker": [
+            "Mama",
+            "Zwiebel",
+            "geschnitten",
+            "Ваха"
+          ],
+          "erklaerung": "Дас = Papa. Er hat etwas gebracht, deshalb Дас (mit -с) und nicht да."
+        },
+        {
+          "nr": "A2",
+          "typ": "bild",
+          "szene": "02",
+          "frage": "Was wäscht Mama?",
+          "optionen": [
+            {
+              "bild": "bilder/gemuese/karotte.png",
+              "wort": "хох, жӀонк, картол",
+              "richtig": true
+            },
+            {
+              "bild": "bilder/geschirr/teller.png",
+              "wort": "бошхап",
+              "richtig": false
+            },
+            {
+              "bild": "bilder/lebensmittel/fleisch.png",
+              "wort": "жижиг",
+              "richtig": false
+            }
+          ],
+          "erklaerung": "Mama wäscht das Gemüse: хох (Zwiebel), жӀонк (Karotte), картол (Kartoffel)."
+        },
+        {
+          "nr": "A3",
+          "typ": "buchstaben",
+          "szene": "03",
+          "text": "Нанас жӀонк цосту.",
+          "frage": "Was schneidet Mama? Lege das Wort.",
+          "wort": "жӀонк",
+          "ablenker": [
+            "а",
+            "х"
+          ],
+          "erklaerung": "жӀонк = Karotte. Achtung: Das Ӏ ist ein eigener Buchstabe."
+        },
+        {
+          "nr": "A4",
+          "typ": "wortbank",
+          "szene": "04",
+          "richtung": "hoeren",
+          "text": "Хедас хох цосту.",
+          "loesung": [
+            "Хедас",
+            "хох",
+            "цосту"
+          ],
+          "ablenker": [
+            "Нанас",
+            "жӀонк",
+            "картол",
+            "деара"
+          ],
+          "erklaerung": "Хедас хох цосту = Хеда schneidet die Zwiebel.",
+          "audio": "suppe_a_04"
+        },
+        {
+          "nr": "A5",
+          "typ": "klasse",
+          "szene": "05",
+          "text_mit_luecke": "Вахас дечиг _еара.",
+          "frage": "Ваха hat Holz gebracht. Welcher Buchstabe fehlt?",
+          "optionen": [
+            "в",
+            "й",
+            "д",
+            "б"
+          ],
+          "loesung": "д",
+          "loesung_ganz": "Вахас дечиг деара.",
+          "erklaerung": "Nicht в! Das Verb richtet sich nicht nach Ваха, sondern nach dem Holz. дечиг ist ein д-Wort, deshalb деара."
+        },
+        {
+          "nr": "A6",
+          "typ": "wortbank",
+          "szene": "06",
+          "richtung": "de_tsch",
+          "tastatur": true,
+          "text": "Papa wirft das Holz in den Ofen.",
+          "loesung": [
+            "Дас",
+            "дечиг",
+            "кхерч",
+            "чу",
+            "кхуссу"
+          ],
+          "auch_richtig": [
+            [
+              "Дас",
+              "кхерч",
+              "чу",
+              "дечиг",
+              "кхуссу"
+            ]
+          ],
+          "ablenker": [
+            "Вахас",
+            "жижиг",
+            "яй",
+            "деара"
+          ],
+          "erklaerung": "кхерч чу = in den Ofen. чу steht nach dem Wort."
+        }
+      ]
+    },
+    "B": {
+      "titel": "Teil 2: Kochen und Essen",
+      "schritte": [
+        {
+          "typ": "karte",
+          "bild": "bilder/kueche/kochtopf.png",
+          "wort": "яй",
+          "deutsch": "Kochtopf",
+          "klasse": "б / д",
+          "mehrzahl": "еш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/geschirr/glas_wasser.png",
+          "wort": "хи",
+          "deutsch": "Wasser",
+          "klasse": "д / д",
+          "mehrzahl": "хиш",
+          "mehrzahl_hinweis": "(auch: Flüsse)"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/lebensmittel/salz.png",
+          "wort": "туьха",
+          "deutsch": "Salz",
+          "klasse": "д / д",
+          "mehrzahl": "туьхаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/kueche/schoepfloeffel.png",
+          "wort": "чами",
+          "deutsch": "Schöpflöffel",
+          "klasse": "б / д",
+          "mehrzahl": "чмеш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/lebensmittel/suppe.png",
+          "wort": "чорпа",
+          "deutsch": "Suppe",
+          "klasse": "й / й",
+          "mehrzahl": "чорпанаш"
+        },
+        {
+          "nr": "B1",
+          "typ": "wortbank",
+          "szene": "07",
+          "richtung": "hoeren",
+          "text": "Нанас яй чу хи дутту.",
+          "loesung": [
+            "Нанас",
+            "яй",
+            "чу",
+            "хи",
+            "дутту"
+          ],
+          "auch_richtig": [
+            [
+              "Нанас",
+              "хи",
+              "яй",
+              "чу",
+              "дутту"
+            ]
+          ],
+          "ablenker": [
+            "Хедас",
+            "туьха",
+            "кхуссу",
+            "кхерч"
+          ],
+          "erklaerung": "Нанас яй чу хи дутту = Mama gießt Wasser in den Topf. дутту passt zu хи (д-Wort).",
+          "audio": "suppe_b_07"
+        },
+        {
+          "nr": "B2",
+          "typ": "bild",
+          "szene": "08",
+          "text": "Хедас жижиг яй чу кхуссу.",
+          "frage": "Was wirft Хеда in den Topf?",
+          "optionen": [
+            {
+              "bild": "bilder/lebensmittel/fleisch.png",
+              "wort": "жижиг",
+              "richtig": true
+            },
+            {
+              "bild": "bilder/gemuese/kartoffel.png",
+              "wort": "картол",
+              "richtig": false
+            },
+            {
+              "bild": "bilder/lebensmittel/salz.png",
+              "wort": "туьха",
+              "richtig": false
+            }
+          ],
+          "erklaerung": "жижиг = Fleisch."
+        },
+        {
+          "nr": "B3",
+          "typ": "wortbank",
+          "szene": "09",
+          "richtung": "de_tsch",
+          "tastatur": true,
+          "text": "Хеда wirft Zwiebel, Karotte und Kartoffel in den Topf.",
+          "loesung": [
+            "Хедас",
+            "хох",
+            "а",
+            "жӀонк",
+            "а",
+            "картол",
+            "а",
+            "яй",
+            "чу",
+            "кхуссу"
+          ],
+          "ablenker": [
+            "Нанас",
+            "жижиг",
+            "дутту"
+          ],
+          "erklaerung": "„und“ heißt а. Es steht nach jedem Wort: хох а, жӀонк а, картол а."
+        },
+        {
+          "nr": "B4",
+          "typ": "wortbank",
+          "szene": "10",
+          "richtung": "tsch_de",
+          "text": "Нанас туьха туьйсу.",
+          "loesung": [
+            "Mama",
+            "streut",
+            "Salz"
+          ],
+          "ablenker": [
+            "Хеда",
+            "gießt",
+            "Wasser",
+            "Fleisch"
+          ],
+          "erklaerung": "туьха = Salz, туьйсу = streut."
+        },
+        {
+          "nr": "B5",
+          "typ": "bild",
+          "szene": "11",
+          "frage": "Womit rührt Mama um?",
+          "optionen": [
+            {
+              "bild": "bilder/kueche/schoepfloeffel.png",
+              "wort": "чами",
+              "richtig": true
+            },
+            {
+              "bild": "bilder/kueche/kuechenmesser.png",
+              "wort": "урс",
+              "richtig": false
+            },
+            {
+              "bild": "bilder/geschirr/gabel.png",
+              "wort": "мӀара",
+              "richtig": false
+            }
+          ],
+          "erklaerung": "чами = Schöpflöffel. Umrühren heißt кего (Wörterbuch Govzalla)."
+        },
+        {
+          "nr": "B6",
+          "typ": "wortbank",
+          "szene": "12",
+          "richtung": "tsch_de",
+          "text": "Чорпа кхехка.",
+          "loesung": [
+            "Die",
+            "Suppe",
+            "kocht"
+          ],
+          "ablenker": [
+            "ist",
+            "fertig",
+            "Wasser",
+            "Topf"
+          ],
+          "erklaerung": "чорпа = Suppe, кхехка = kocht."
+        },
+        {
+          "nr": "B7",
+          "typ": "klasse",
+          "szene": "13",
+          "text_mit_luecke": "Чорпа кийча _.",
+          "frage": "Mama probiert: Die Suppe ist fertig. Welches „ist“ passt?",
+          "optionen": [
+            "ву",
+            "ю",
+            "ду",
+            "бу"
+          ],
+          "loesung": "ю",
+          "loesung_ganz": "Чорпа кийча ю.",
+          "erklaerung": "чорпа ist ein й-Wort. Deshalb heißt „ist“ hier ю."
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/geschirr/loeffel.png",
+          "wort": "Ӏайг",
+          "deutsch": "Löffel",
+          "klasse": "б / д",
+          "mehrzahl": "Ӏайгаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "bilder/geschirr/teller_tief.png",
+          "wort": "бошхап",
+          "deutsch": "Teller",
+          "klasse": "д / д",
+          "mehrzahl": "бошхепаш"
+        },
+        {
+          "typ": "karte",
+          "bild": "story_suppe/tisch.png",
+          "wort": "стол",
+          "deutsch": "Tisch"
+        },
+        {
+          "nr": "B8",
+          "typ": "wortbank",
+          "szene": "14",
+          "richtung": "de_tsch",
+          "text": "Хеда legt die Löffel auf den Tisch.",
+          "loesung": [
+            "Хедас",
+            "Ӏайгаш",
+            "стол",
+            "тӀе",
+            "туьллу"
+          ],
+          "auch_richtig": [
+            [
+              "Хедас",
+              "стол",
+              "тӀе",
+              "Ӏайгаш",
+              "туьллу"
+            ]
+          ],
+          "ablenker": [
+            "Вахас",
+            "бошхепаш",
+            "чу",
+            "деара"
+          ],
+          "erklaerung": "стол тӀе = auf den Tisch. тӀе steht nach dem Wort, so wie чу."
+        },
+        {
+          "nr": "B9",
+          "typ": "bild",
+          "szene": "15a",
+          "text": "Вахас бошхепаш деара.",
+          "frage": "Was hat Ваха gebracht?",
+          "optionen": [
+            {
+              "bild": "bilder/geschirr/teller_tief.png",
+              "wort": "бошхепаш",
+              "richtig": true
+            },
+            {
+              "bild": "bilder/geschirr/loeffel.png",
+              "wort": "Ӏайгаш",
+              "richtig": false
+            },
+            {
+              "bild": "bilder/kueche/kochtopf.png",
+              "wort": "яй",
+              "richtig": false
+            }
+          ],
+          "erklaerung": "бошхепаш = Teller (Mehrzahl). Es ist ein д-Wort, deshalb wieder деара."
+        },
+        {
+          "nr": "B10",
+          "typ": "wortbank",
+          "szene": "16",
+          "richtung": "tsch_de",
+          "text": "Нанас бошхепаш чу чорпа ютту.",
+          "loesung": [
+            "Mama",
+            "füllt",
+            "die",
+            "Suppe",
+            "in",
+            "die",
+            "Teller"
+          ],
+          "ablenker": [
+            "Хеда",
+            "gießt",
+            "Wasser",
+            "Topf"
+          ],
+          "erklaerung": "бошхепаш чу = in die Teller. ютту fängt mit й an, weil чорпа ein й-Wort ist."
+        },
+        {
+          "nr": "B11",
+          "typ": "wortbank",
+          "szene": "17",
+          "richtung": "de_tsch",
+          "tastatur": true,
+          "text": "Wir essen die leckere Suppe.",
+          "loesung": [
+            "Вай",
+            "чоме",
+            "чорпа",
+            "йоу"
+          ],
+          "ablenker": [
+            "Нанас",
+            "хи",
+            "жижиг",
+            "кийча",
+            "юур"
+          ],
+          "erklaerung": "Вай = wir, чоме = lecker. йоу richtet sich nach чорпа (й-Wort), nicht nach вай."
+        }
+      ]
+    }
+  }
+}

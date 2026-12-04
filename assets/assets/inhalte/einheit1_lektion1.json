@@ -1,0 +1,162 @@
+{
+  "einheit": 1,
+  "einheit_titel": "Begrüßung",
+  "lektion": 1,
+  "titel": "Марша! – Hallo sagen",
+  "ziel": "Einen Mann, eine Frau und eine Gruppe begrüßen. Ja und nein sagen.",
+  "xp": 10,
+  "woerter": [
+    { "id": "marsha_vogiyla", "text": "Марша вогӀийла!", "deutsch": "Hallo! / Willkommen! (zu einem Mann oder Jungen)", "audio": "audio/marsha_vogiyla.mp3", "bild": "bilder/gruss_mann.png", "quelle": "Buch S. 26", "pruefstatus": "buch" },
+    { "id": "marsha_yogiyla", "text": "Марша йогӀийла!", "deutsch": "Hallo! / Willkommen! (zu einer Frau oder einem Mädchen)", "audio": "audio/marsha_yogiyla.mp3", "bild": "bilder/gruss_frau.png", "quelle": "Buch S. 26", "pruefstatus": "buch" },
+    { "id": "marsha_dogiyla", "text": "Марша догӀийла!", "deutsch": "Hallo! / Willkommen! (zu mehreren)", "audio": "audio/marsha_dogiyla.mp3", "bild": "bilder/gruss_gruppe.png", "quelle": "Buch S. 26, S. 159", "pruefstatus": "buch" },
+    { "id": "marshalla_khuylda", "text": "Маршалла хуьлда.", "deutsch": "Guten Tag. (wörtlich: Friede sei.)", "audio": "audio/marshalla_khuylda.mp3", "bild": null, "quelle": "Buch S. 159", "pruefstatus": "buch" },
+    { "id": "haa", "text": "ХӀаъ.", "deutsch": "Ja.", "audio": "audio/haa.mp3", "bild": null, "quelle": "Buch S. 159", "pruefstatus": "buch" },
+    { "id": "han_ha", "text": "ХӀан-хӀа.", "deutsch": "Nein.", "audio": "audio/han_ha.mp3", "bild": null, "quelle": "Buch S. 64", "pruefstatus": "buch" }
+  ],
+  "tipps_beim_antippen": {
+    "марша": "in Frieden, frei",
+    "вогӀийла": "mögest du kommen (zu einem Mann)",
+    "йогӀийла": "mögest du kommen (zu einer Frau)",
+    "догӀийла": "möget ihr kommen (zu mehreren)",
+    "маршалла": "Gruß, Friede",
+    "хуьлда": "möge sein",
+    "хӀаъ": "ja",
+    "хӀан-хӀа": "nein"
+  },
+  "aufgaben": [
+    {
+      "nr": 1, "typ": "bild_waehlen", "neu": ["marsha_vogiyla"],
+      "anweisung": "Wen begrüßt man so?", "text": "Марша вогӀийла!", "audio": "audio/marsha_vogiyla.mp3",
+      "optionen": [
+        { "bild": "bilder/gruss_mann.png", "beschriftung": "einen Jungen", "richtig": true },
+        { "bild": "bilder/gruss_frau.png", "beschriftung": "ein Mädchen", "richtig": false },
+        { "bild": "bilder/gruss_gruppe.png", "beschriftung": "eine Gruppe", "richtig": false }
+      ],
+      "erklaerung": "вогӀийла mit в sagt man zu einem Mann oder Jungen."
+    },
+    {
+      "nr": 2, "typ": "bild_waehlen", "neu": ["marsha_yogiyla"],
+      "anweisung": "Wen begrüßt man so?", "text": "Марша йогӀийла!", "audio": "audio/marsha_yogiyla.mp3",
+      "optionen": [
+        { "bild": "bilder/gruss_mann.png", "beschriftung": "einen Jungen", "richtig": false },
+        { "bild": "bilder/gruss_frau.png", "beschriftung": "ein Mädchen", "richtig": true },
+        { "bild": "bilder/gruss_gruppe.png", "beschriftung": "eine Gruppe", "richtig": false }
+      ],
+      "erklaerung": "йогӀийла mit й sagt man zu einer Frau oder einem Mädchen."
+    },
+    {
+      "nr": 3, "typ": "bild_waehlen", "neu": ["marsha_dogiyla"],
+      "anweisung": "Wen begrüßt man so?", "text": "Марша догӀийла!", "audio": "audio/marsha_dogiyla.mp3",
+      "optionen": [
+        { "bild": "bilder/gruss_mann.png", "beschriftung": "einen Jungen", "richtig": false },
+        { "bild": "bilder/gruss_frau.png", "beschriftung": "ein Mädchen", "richtig": false },
+        { "bild": "bilder/gruss_gruppe.png", "beschriftung": "eine Gruppe", "richtig": true }
+      ],
+      "erklaerung": "догӀийла mit д sagt man zu mehreren Personen."
+    },
+    {
+      "nr": 4, "typ": "luecke_klasse",
+      "anweisung": "Ваха begrüßt das Mädchen. Welcher Buchstabe fehlt?",
+      "bild": "bilder/szene_vacha_gruesst_maedchen.png",
+      "text_mit_luecke": "Марша _огӀийла!", "optionen": ["в", "й", "д"], "loesung": "й", "loesung_ganz": "Марша йогӀийла!",
+      "erklaerung": "Der Gruß richtet sich nach der Person, die begrüßt wird. Ваха ist ein Junge, aber er begrüßt ein Mädchen. Deshalb heißt es йогӀийла."
+    },
+    {
+      "nr": 5, "typ": "luecke_klasse",
+      "anweisung": "Das Mädchen begrüßt Ваха. Welcher Buchstabe fehlt?",
+      "bild": "bilder/szene_maedchen_gruesst_vacha.png",
+      "text_mit_luecke": "Марша _огӀийла!", "optionen": ["в", "й", "д"], "loesung": "в", "loesung_ganz": "Марша вогӀийла!",
+      "erklaerung": "Das Mädchen spricht, aber sie begrüßt einen Jungen. Deshalb heißt es вогӀийла."
+    },
+    {
+      "nr": 6, "typ": "hoeren_waehlen",
+      "anweisung": "Hör zu. Was bedeutet das?", "audio": "audio/marsha_dogiyla.mp3", "text_anzeigen": false,
+      "optionen": [
+        { "text": "Hallo! (zu mehreren)", "richtig": true },
+        { "text": "Hallo! (zu einem Jungen)", "richtig": false },
+        { "text": "Hallo! (zu einem Mädchen)", "richtig": false }
+      ],
+      "erklaerung": "Du hast „Марша догӀийла!“ gehört. Das д zeigt: Es sind mehrere."
+    },
+    {
+      "nr": 7, "typ": "paare", "neu": ["haa", "han_ha"],
+      "anweisung": "Finde die Paare.",
+      "paare": [
+        { "links": "ХӀаъ", "rechts": "Ja" },
+        { "links": "ХӀан-хӀа", "rechts": "Nein" },
+        { "links": "Марша вогӀийла!", "rechts": "Hallo! (zu einem Jungen)" },
+        { "links": "Марша йогӀийла!", "rechts": "Hallo! (zu einem Mädchen)" },
+        { "links": "Марша догӀийла!", "rechts": "Hallo! (zu mehreren)" }
+      ],
+      "audio_beim_antippen": true
+    },
+    {
+      "nr": 8, "typ": "satz_bauen", "richtung": "tsch_de", "neu": ["marshalla_khuylda"],
+      "anweisung": "Übersetze.", "text": "Маршалла хуьлда.", "audio": "audio/marshalla_khuylda.mp3",
+      "bausteine": ["Guten", "Tag", "Abend", "Nacht", "Ja"],
+      "loesung": ["Guten", "Tag"], "auch_richtig": [["Friede", "sei"]],
+      "erklaerung": "Маршалла хуьлда heißt wörtlich „Friede sei“. Man benutzt es wie „Guten Tag“."
+    },
+    {
+      "nr": 9, "typ": "satz_bauen", "richtung": "de_tsch",
+      "anweisung": "Übersetze ins Tschetschenische.", "text": "Hallo! (zu mehreren)",
+      "bausteine": ["Марша", "догӀийла", "вогӀийла", "йогӀийла", "хуьлда"],
+      "loesung": ["Марша", "догӀийла"],
+      "erklaerung": "Zu mehreren Personen sagt man догӀийла mit д."
+    },
+    {
+      "nr": 10, "typ": "situation",
+      "anweisung": "Ваха trifft seine Freunde. Was sagt er?", "bild": "bilder/szene_vacha_freunde.png",
+      "optionen": [
+        { "text": "Марша догӀийла!", "richtig": true },
+        { "text": "Марша вогӀийла!", "richtig": false },
+        { "text": "Марша йогӀийла!", "richtig": false }
+      ],
+      "erklaerung": "Es sind mehrere Freunde. Deshalb д: догӀийла."
+    },
+    {
+      "nr": 11, "typ": "richtig_falsch",
+      "anweisung": "Stimmt das? Antworte auf Tschetschenisch!", "bild": "bilder/gruss_frau.png",
+      "aussage": "Zu ihr sagt man: Марша вогӀийла!",
+      "optionen": [
+        { "text": "ХӀаъ", "bedeutung": "Ja", "richtig": false },
+        { "text": "ХӀан-хӀа", "bedeutung": "Nein", "richtig": true }
+      ],
+      "erklaerung": "ХӀан-хӀа, das stimmt nicht. Zu einem Mädchen sagt man Марша йогӀийла!"
+    },
+    {
+      "nr": 12, "typ": "satz_bauen", "richtung": "hoeren",
+      "anweisung": "Hör zu und lege die Wörter.", "audio": "audio/marsha_yogiyla.mp3",
+      "bausteine": ["Марша", "йогӀийла", "вогӀийла", "догӀийла", "хуьлда"],
+      "loesung": ["Марша", "йогӀийла"],
+      "erklaerung": "Du hast „Марша йогӀийла!“ gehört."
+    },
+    {
+      "nr": 13, "typ": "situation",
+      "anweisung": "Ваха begrüßt dich. Was sagt er?", "bild": "bilder/szene_vacha_gruesst_nutzer.png",
+      "abhaengig_vom_nutzer": true,
+      "optionen_wenn_nutzer_maennlich": [
+        { "text": "Марша вогӀийла!", "richtig": true },
+        { "text": "Марша йогӀийла!", "richtig": false },
+        { "text": "Марша догӀийла!", "richtig": false }
+      ],
+      "optionen_wenn_nutzer_weiblich": [
+        { "text": "Марша йогӀийла!", "richtig": true },
+        { "text": "Марша вогӀийла!", "richtig": false },
+        { "text": "Марша догӀийла!", "richtig": false }
+      ],
+      "erklaerung_maennlich": "Du bist ein Junge oder Mann. Deshalb sagt Ваха zu dir вогӀийла.",
+      "erklaerung_weiblich": "Du bist ein Mädchen oder eine Frau. Deshalb sagt Ваха zu dir йогӀийла."
+    },
+    {
+      "nr": 14, "typ": "hoeren_waehlen",
+      "anweisung": "Hör zu. Was bedeutet das?", "audio": "audio/han_ha.mp3", "text_anzeigen": false,
+      "optionen": [
+        { "text": "Nein", "richtig": true },
+        { "text": "Ja", "richtig": false },
+        { "text": "Guten Tag", "richtig": false }
+      ],
+      "erklaerung": "Du hast „ХӀан-хӀа“ gehört. Das heißt „nein“."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "gesicht": {
+  "cx": 512,
+  "cy": 330,
+  "r": 118
+ },
+ "mund_bis_y": {
+  "froh": null,
+  "denkt": 403.5,
+  "jubelt": null,
+  "traurig": null,
+  "frech": null,
+  "stolz": null
+ }
+}
