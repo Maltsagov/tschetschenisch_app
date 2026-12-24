@@ -1,0 +1,7 @@
+Hier kommen die gesprochenen Sätze für die Hör-Aufgaben hin (MP3).
+Der Dateiname steht in assets/inhalte/suppe_aufgaben.json im Feld "audio".
+
+suppe_a_04.mp3  =  Хедас хох цосту.
+suppe_b_07.mp3  =  Нанас яй чу хи дутту.
+
+Tipp: ruhig und deutlich sprechen, vorne und hinten kaum Stille lassen.
