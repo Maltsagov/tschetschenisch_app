@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "titel": "Чорпа – Suppe kochen",
   "hinweis": "Alle Sätze sind ungeprüft (von Claude nach der Grammatik gebaut). Plan: claude/13_aufgaben_struktur.md",
   "tipps": {
@@ -75,7 +76,8 @@
       "schritte": [
         {
           "typ": "karte",
-          "bild": "bilder/lebensmittel/fleisch.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/lebensmittel/fleisch.webp",
           "wort": "жижиг",
           "deutsch": "Fleisch",
           "klasse": "д / д",
@@ -83,7 +85,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/gemuese/zwiebel.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/gemuese/zwiebel.webp",
           "wort": "хох",
           "deutsch": "Zwiebel",
           "klasse": "б / д",
@@ -91,7 +94,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/gemuese/karotte.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/gemuese/karotte.webp",
           "wort": "жӀонк",
           "deutsch": "Karotte",
           "klasse": "д / д",
@@ -99,7 +103,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/gemuese/kartoffel.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/gemuese/kartoffel.webp",
           "wort": "картол",
           "deutsch": "Kartoffel",
           "klasse": "й / й",
@@ -107,7 +112,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/kueche/kuechenmesser.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/kueche/kuechenmesser.webp",
           "wort": "урс",
           "deutsch": "Messer",
           "klasse": "д / д",
@@ -115,6 +121,7 @@
         },
         {
           "typ": "karte",
+          "pruefstatus": "ungeprueft",
           "bild": "story_suppe/brennholz.webp",
           "wort": "дечиг",
           "deutsch": "Brennholz",
@@ -122,7 +129,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/kueche/herd.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/kueche/herd.webp",
           "wort": "кхерч",
           "deutsch": "Ofen, Herd",
           "klasse": "б / б",
@@ -131,6 +139,7 @@
         {
           "nr": "A1",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "01b",
           "richtung": "tsch_de",
           "text": "Дас жижиг деара.",
@@ -151,21 +160,22 @@
         {
           "nr": "A2",
           "typ": "bild",
+          "pruefstatus": "ungeprueft",
           "szene": "02",
           "frage": "Was wäscht Mama?",
           "optionen": [
             {
-              "bild": "bilder/gemuese/karotte.png",
+              "bild": "bilder/gemuese/karotte.webp",
               "wort": "хох, жӀонк, картол",
               "richtig": true
             },
             {
-              "bild": "bilder/geschirr/teller.png",
+              "bild": "bilder/geschirr/teller.webp",
               "wort": "бошхап",
               "richtig": false
             },
             {
-              "bild": "bilder/lebensmittel/fleisch.png",
+              "bild": "bilder/lebensmittel/fleisch.webp",
               "wort": "жижиг",
               "richtig": false
             }
@@ -175,6 +185,7 @@
         {
           "nr": "A3",
           "typ": "buchstaben",
+          "pruefstatus": "ungeprueft",
           "szene": "03",
           "text": "Нанас жӀонк цосту.",
           "frage": "Was schneidet Mama? Lege das Wort.",
@@ -188,6 +199,7 @@
         {
           "nr": "A4",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "04",
           "richtung": "hoeren",
           "text": "Хедас хох цосту.",
@@ -208,6 +220,7 @@
         {
           "nr": "A5",
           "typ": "klasse",
+          "pruefstatus": "ungeprueft",
           "szene": "05",
           "text_mit_luecke": "Вахас дечиг _еара.",
           "frage": "Ваха hat Holz gebracht. Welcher Buchstabe fehlt?",
@@ -224,6 +237,7 @@
         {
           "nr": "A6",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "06",
           "richtung": "de_tsch",
           "tastatur": true,
@@ -259,7 +273,8 @@
       "schritte": [
         {
           "typ": "karte",
-          "bild": "bilder/kueche/kochtopf.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/kueche/kochtopf.webp",
           "wort": "яй",
           "deutsch": "Kochtopf",
           "klasse": "б / д",
@@ -267,7 +282,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/geschirr/glas_wasser.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/geschirr/glas_wasser.webp",
           "wort": "хи",
           "deutsch": "Wasser",
           "klasse": "д / д",
@@ -276,7 +292,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/lebensmittel/salz.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/lebensmittel/salz.webp",
           "wort": "туьха",
           "deutsch": "Salz",
           "klasse": "д / д",
@@ -284,7 +301,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/kueche/schoepfloeffel.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/kueche/schoepfloeffel.webp",
           "wort": "чами",
           "deutsch": "Schöpflöffel",
           "klasse": "б / д",
@@ -292,7 +310,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/lebensmittel/suppe.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/lebensmittel/suppe.webp",
           "wort": "чорпа",
           "deutsch": "Suppe",
           "klasse": "й / й",
@@ -301,6 +320,7 @@
         {
           "nr": "B1",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "07",
           "richtung": "hoeren",
           "text": "Нанас яй чу хи дутту.",
@@ -332,22 +352,23 @@
         {
           "nr": "B2",
           "typ": "bild",
+          "pruefstatus": "ungeprueft",
           "szene": "08",
           "text": "Хедас жижиг яй чу кхуссу.",
           "frage": "Was wirft Хеда in den Topf?",
           "optionen": [
             {
-              "bild": "bilder/lebensmittel/fleisch.png",
+              "bild": "bilder/lebensmittel/fleisch.webp",
               "wort": "жижиг",
               "richtig": true
             },
             {
-              "bild": "bilder/gemuese/kartoffel.png",
+              "bild": "bilder/gemuese/kartoffel.webp",
               "wort": "картол",
               "richtig": false
             },
             {
-              "bild": "bilder/lebensmittel/salz.png",
+              "bild": "bilder/lebensmittel/salz.webp",
               "wort": "туьха",
               "richtig": false
             }
@@ -357,6 +378,7 @@
         {
           "nr": "B3",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "09",
           "richtung": "de_tsch",
           "tastatur": true,
@@ -383,6 +405,7 @@
         {
           "nr": "B4",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "10",
           "richtung": "tsch_de",
           "text": "Нанас туьха туьйсу.",
@@ -402,21 +425,22 @@
         {
           "nr": "B5",
           "typ": "bild",
+          "pruefstatus": "ungeprueft",
           "szene": "11",
           "frage": "Womit rührt Mama um?",
           "optionen": [
             {
-              "bild": "bilder/kueche/schoepfloeffel.png",
+              "bild": "bilder/kueche/schoepfloeffel.webp",
               "wort": "чами",
               "richtig": true
             },
             {
-              "bild": "bilder/kueche/kuechenmesser.png",
+              "bild": "bilder/kueche/kuechenmesser.webp",
               "wort": "урс",
               "richtig": false
             },
             {
-              "bild": "bilder/geschirr/gabel.png",
+              "bild": "bilder/geschirr/gabel.webp",
               "wort": "мӀара",
               "richtig": false
             }
@@ -426,6 +450,7 @@
         {
           "nr": "B6",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "12",
           "richtung": "tsch_de",
           "text": "Чорпа кхехка.",
@@ -445,6 +470,7 @@
         {
           "nr": "B7",
           "typ": "klasse",
+          "pruefstatus": "ungeprueft",
           "szene": "13",
           "text_mit_luecke": "Чорпа кийча _.",
           "frage": "Mama probiert: Die Suppe ist fertig. Welches „ist“ passt?",
@@ -460,7 +486,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/geschirr/loeffel.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/geschirr/loeffel.webp",
           "wort": "Ӏайг",
           "deutsch": "Löffel",
           "klasse": "б / д",
@@ -468,7 +495,8 @@
         },
         {
           "typ": "karte",
-          "bild": "bilder/geschirr/teller_tief.png",
+          "pruefstatus": "ungeprueft",
+          "bild": "bilder/geschirr/teller_tief.webp",
           "wort": "бошхап",
           "deutsch": "Teller",
           "klasse": "д / д",
@@ -476,6 +504,7 @@
         },
         {
           "typ": "karte",
+          "pruefstatus": "ungeprueft",
           "bild": "story_suppe/tisch.webp",
           "wort": "стол",
           "deutsch": "Tisch"
@@ -483,6 +512,7 @@
         {
           "nr": "B8",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "14",
           "richtung": "de_tsch",
           "text": "Хеда legt die Löffel auf den Tisch.",
@@ -513,22 +543,23 @@
         {
           "nr": "B9",
           "typ": "bild",
+          "pruefstatus": "ungeprueft",
           "szene": "15a",
           "text": "Вахас бошхепаш деара.",
           "frage": "Was hat Ваха gebracht?",
           "optionen": [
             {
-              "bild": "bilder/geschirr/teller_tief.png",
+              "bild": "bilder/geschirr/teller_tief.webp",
               "wort": "бошхепаш",
               "richtig": true
             },
             {
-              "bild": "bilder/geschirr/loeffel.png",
+              "bild": "bilder/geschirr/loeffel.webp",
               "wort": "Ӏайгаш",
               "richtig": false
             },
             {
-              "bild": "bilder/kueche/kochtopf.png",
+              "bild": "bilder/kueche/kochtopf.webp",
               "wort": "яй",
               "richtig": false
             }
@@ -538,6 +569,7 @@
         {
           "nr": "B10",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "16",
           "richtung": "tsch_de",
           "text": "Нанас бошхепаш чу чорпа ютту.",
@@ -572,6 +604,7 @@
         {
           "nr": "B11",
           "typ": "wortbank",
+          "pruefstatus": "ungeprueft",
           "szene": "17",
           "richtung": "de_tsch",
           "tastatur": true,
