@@ -55,11 +55,36 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script>
+    // Handy drehen: Safari meldet die neue Größe manchmal, bevor sie wirklich gilt. Flutter misst dann noch die alte
+    // und bleibt dabei: Das Bild liegt verdreht im Eck. Deshalb wird nachgemessen, sobald die Größe steht.
+    (() => {
+      let uhren = [];
+      const messen = () => window.visualViewport.dispatchEvent(new Event('resize')); // darauf hört Flutter
+      const nachmessen = () => {
+        uhren.forEach(clearTimeout);
+        uhren = [60, 200, 500, 1000, 2000].map((ms) => setTimeout(messen, ms));
+      };
+      if (window.visualViewport) {
+        for (const was of ['resize', 'orientationchange', 'pageshow']) window.addEventListener(was, nachmessen);
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) nachmessen(); });
+        // Merkt auch Größen, die Safari gar nicht meldet, zum Beispiel wenn die Adressleiste verschwindet.
+        if (window.ResizeObserver) {
+          const waechter = new ResizeObserver(nachmessen);
+          waechter.observe(document.documentElement);
+          waechter.observe(document.body); // Flutter spannt <body> über das ganze Fenster
+        }
+      }
+      // Rutscht ein Finger unten aus dem Bild, meldet Safari zu früh „keine Taste gedrückt“. Flutter verliert dann das
+      // Loslassen, und der Finger gilt für immer als aufgelegt (flutter/flutter#196921). Finger brauchen diese Meldung nicht.
+      window.addEventListener('pointerleave', (e) => { if (e.pointerType === 'touch') e.stopImmediatePropagation(); }, true);
+    })();
+  </script>
+  <script>
     // Neue Version erkennen und sauber laden. Ohne das nimmt das Handy nach einem Hochladen noch
     // alte Dateien aus dem Speicher, und die alte App sucht Dateien, die es nicht mehr gibt.
     // `werkzeuge/web_bauen.py` trägt die Version ein und schreibt `stand.json`.
     (() => {
-      const meine = '25.12. 04:46';
+      const meine = '25.12. 08:46';
       // Mit der Version in der Adresse passen App und Startseite immer zusammen.
       const zusatz = meine.startsWith('@') ? '' : '?v=' + meine.replace(/[^0-9A-Za-z]/g, '');
       let gestartet = false, zuhause = false, neu = null, prueft = false;
