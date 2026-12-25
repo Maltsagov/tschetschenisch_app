@@ -54,6 +54,66 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // Neue Version erkennen und sauber laden. Ohne das nimmt das Handy nach einem Hochladen noch
+    // alte Dateien aus dem Speicher, und die alte App sucht Dateien, die es nicht mehr gibt.
+    // `werkzeuge/web_bauen.py` trägt die Version ein und schreibt `stand.json`.
+    (() => {
+      const meine = '25.12. 03:33';
+      // Mit der Version in der Adresse passen App und Startseite immer zusammen.
+      const zusatz = meine.startsWith('@') ? '' : '?v=' + meine.replace(/[^0-9A-Za-z]/g, '');
+      let gestartet = false, zuhause = false, neu = null, prueft = false;
+
+      function starten() {
+        if (gestartet) return;
+        gestartet = true;
+        const s = document.createElement('script');
+        s.src = 'flutter_bootstrap.js' + zusatz;
+        document.body.appendChild(s);
+      }
+
+      async function standHolen() {
+        const a = await fetch('stand.json?' + Date.now(), {cache: 'no-store'});
+        return a.ok ? await a.json() : null;
+      }
+
+      async function pruefen() {
+        if (neu) return wechseln();
+        if (prueft || meine.startsWith('@')) return;
+        prueft = true;
+        try {
+          const stand = await standHolen();
+          // Je Version nur ein Versuch, damit die Seite nie endlos neu lädt.
+          if (stand && stand.version !== meine && sessionStorage.getItem('geladen') !== stand.version) {
+            // Alle wichtigen Dateien frisch in den Speicher holen, erst dann neu laden.
+            const antworten = await Promise.all(stand.dateien.map((d) => fetch(d, {cache: 'reload'})));
+            if (antworten.every((x) => x.ok)) neu = stand.version;
+          }
+        } catch (e) {
+          // Kein Internet: Die App läuft mit der alten Version weiter.
+        }
+        prueft = false;
+        await wechseln();
+      }
+
+      // Nie mitten in einer Lektion neu laden, nur vor dem Start oder auf dem Lernpfad.
+      async function wechseln() {
+        if (!neu) return;
+        // Ohne Internet würde das Neuladen nur eine Fehlerseite zeigen.
+        if (!(await standHolen().catch(() => null))) return;
+        if (gestartet && !zuhause) return;
+        sessionStorage.setItem('geladen', neu);
+        location.reload();
+      }
+
+      // Das meldet die App (lib/core/zuhause_web.dart).
+      window.appZuhause = (ja) => { zuhause = ja; wechseln(); };
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) pruefen(); });
+
+      // Höchstens 1,5 Sekunden warten, sonst startet die App mit der Version, die da ist.
+      const warten = setTimeout(starten, 1500);
+      pruefen().then(() => { if (!neu) { clearTimeout(warten); starten(); } });
+    })();
+  </script>
 </body>
 </html>
