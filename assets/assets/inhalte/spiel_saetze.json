@@ -22,7 +22,11 @@
     {"id": "wir_brauchen", "stufe": 2, "text": "Тхуна {ware} оьшу.", "deutsch": "Wir brauchen {ware}.", "quelle": "marktsaetze 3", "pruefstatus": "ungeprueft"},
     {"id": "hast_du", "stufe": 2, "text": "{ware} {ду}й хьоьгахь?", "deutsch": "Hast du {ware}?", "quelle": "marktsaetze 4", "pruefstatus": "ungeprueft"},
     {"id": "mama_kocht", "stufe": 3, "text": "Нанас чорпа кхехкайо. Цунна {ware} оьшу.", "deutsch": "Mama kocht Suppe. Sie braucht {ware}.", "nur": ["хи", "туьха", "жижиг", "жӀонк", "картол", "хох", "яй", "чами", "урс", "дечиг"], "personen": ["mutter"], "quelle": "marktsaetze 5", "pruefstatus": "ungeprueft"},
-    {"id": "zwei_drei", "stufe": 3, "text": "{2} а, {3} а лохьа суна.", "deutsch": "Gib mir {2} und {3}.", "quelle": "marktsaetze 7", "pruefstatus": "ungeprueft"}
+    {"id": "zwei_drei", "stufe": 3, "text": "{2} а, {3} а лохьа суна.", "deutsch": "Gib mir {2} und {3}.", "quelle": "marktsaetze 7", "pruefstatus": "ungeprueft"},
+    {"id": "kampf_das_ist", "stufe": 1, "text": "ХӀара {ware} {ду}.", "deutsch": "Das ist {nominativ}.", "spiele": ["kampf"], "quelle": "Grammatik 6.4 und 9.4, wie Satzliste „Сан адрес хӀара ду“", "pruefstatus": "ungeprueft"},
+    {"id": "kampf_sehe", "stufe": 1, "text": "Суна {ware} го.", "deutsch": "Ich sehe {ware}.", "spiele": ["kampf"], "quelle": "Buch-Wörterbuch ган (го), Dativ nach Grammatik 9.15", "pruefstatus": "ungeprueft"},
+    {"id": "kampf_wo", "stufe": 2, "text": "{ware} мичахь {ду}?", "deutsch": "Wo ist hier {nominativ}?", "spiele": ["kampf"], "quelle": "wie Satzliste „Мансура урам мичахь бу?“", "pruefstatus": "ungeprueft"},
+    {"id": "kampf_brauchen_wo", "stufe": 3, "text": "Тхуна {ware} оьшу. Иза мичахь {ду}?", "deutsch": "Wir brauchen {ware}. Wo ist das?", "spiele": ["kampf"], "quelle": "marktsaetze 3 und Satzliste „Мансура урам мичахь бу?“", "pruefstatus": "ungeprueft"}
   ],
   "saetze": [
     {"id": "mama_karotte", "stufe": 1, "text": "Нанас жӀонк цосту.", "deutsch": "Mama schneidet die Karotte.", "waren": {"жӀонк": "жӀонк"}, "personen": ["mutter"], "quelle": "suppe_aufgaben A3", "pruefstatus": "ungeprueft"},
