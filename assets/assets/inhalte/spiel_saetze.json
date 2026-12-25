@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "zahlen": {"2": "ши", "3": "кхо"},
+  "waren": {
+    "хи": {"klasse": "д", "deutsch": "Wasser"},
+    "туьха": {"klasse": "д", "deutsch": "Salz"},
+    "жижиг": {"klasse": "д", "deutsch": "Fleisch"},
+    "дечиг": {"klasse": "д", "deutsch": "Holz"},
+    "жӀонк": {"klasse": "д", "deutsch": "eine Karotte", "mehrere": "Karotten"},
+    "урс": {"klasse": "д", "deutsch": "ein Messer", "mehrere": "Messer"},
+    "бошхап": {"klasse": "д", "deutsch": "einen Teller", "mehrere": "Teller"},
+    "картол": {"klasse": "й", "deutsch": "eine Kartoffel", "mehrere": "Kartoffeln"},
+    "хох": {"klasse": "б", "deutsch": "eine Zwiebel", "mehrere": "Zwiebeln"},
+    "яй": {"klasse": "б", "deutsch": "einen Topf", "mehrere": "Töpfe"},
+    "чами": {"klasse": "б", "deutsch": "einen Schöpflöffel", "mehrere": "Schöpflöffel"},
+    "Ӏайг": {"klasse": "б", "deutsch": "einen Löffel", "mehrere": "Löffel"}
+  },
+  "falsch": {"text": "ХӀан-хӀа, и суна ца оьшу.", "deutsch": "Nein, das brauche ich nicht.", "quelle": "marktsaetze 6", "pruefstatus": "ungeprueft"},
+  "muster": [
+    {"id": "brauche", "stufe": 1, "text": "Суна {ware} оьшу.", "deutsch": "Ich brauche {ware}.", "quelle": "marktsaetze 1", "pruefstatus": "ungeprueft"},
+    {"id": "gib", "stufe": 1, "text": "{ware} лохьа суна.", "deutsch": "Gib mir bitte {ware}.", "formen": {"картол": "картолаш"}, "quelle": "marktsaetze 2", "pruefstatus": "ungeprueft"},
+    {"id": "wir_brauchen", "stufe": 2, "text": "Тхуна {ware} оьшу.", "deutsch": "Wir brauchen {ware}.", "quelle": "marktsaetze 3", "pruefstatus": "ungeprueft"},
+    {"id": "hast_du", "stufe": 2, "text": "{ware} {ду}й хьоьгахь?", "deutsch": "Hast du {ware}?", "quelle": "marktsaetze 4", "pruefstatus": "ungeprueft"},
+    {"id": "mama_kocht", "stufe": 3, "text": "Нанас чорпа кхехкайо. Цунна {ware} оьшу.", "deutsch": "Mama kocht Suppe. Sie braucht {ware}.", "nur": ["хи", "туьха", "жижиг", "жӀонк", "картол", "хох", "яй", "чами", "урс", "дечиг"], "personen": ["mutter"], "quelle": "marktsaetze 5", "pruefstatus": "ungeprueft"},
+    {"id": "zwei_drei", "stufe": 3, "text": "{2} а, {3} а лохьа суна.", "deutsch": "Gib mir {2} und {3}.", "quelle": "marktsaetze 7", "pruefstatus": "ungeprueft"}
+  ],
+  "saetze": [
+    {"id": "mama_karotte", "stufe": 1, "text": "Нанас жӀонк цосту.", "deutsch": "Mama schneidet die Karotte.", "waren": {"жӀонк": "жӀонк"}, "personen": ["mutter"], "quelle": "suppe_aufgaben A3", "pruefstatus": "ungeprueft"},
+    {"id": "heda_zwiebel", "stufe": 1, "text": "Хедас хох цосту.", "deutsch": "Хеда schneidet die Zwiebel.", "waren": {"хох": "хох"}, "personen": ["heda"], "quelle": "suppe_aufgaben A4", "pruefstatus": "ungeprueft"},
+    {"id": "mama_salz", "stufe": 1, "text": "Нанас туьха туьйсу.", "deutsch": "Mama streut Salz.", "waren": {"туьха": "туьха"}, "personen": ["mutter"], "quelle": "suppe_aufgaben B4", "pruefstatus": "ungeprueft"},
+    {"id": "papa_holz", "stufe": 2, "text": "Дас дечиг кхерч чу кхуссу.", "deutsch": "Papa wirft das Holz in den Ofen.", "waren": {"дечиг": "дечиг"}, "personen": ["vater"], "quelle": "suppe_aufgaben A6", "pruefstatus": "ungeprueft"},
+    {"id": "mama_wasser", "stufe": 2, "text": "Нанас яй чу хи дутту.", "deutsch": "Mama gießt Wasser in den Topf.", "waren": {"яй": "яй", "хи": "хи"}, "personen": ["mutter"], "quelle": "suppe_aufgaben B1", "pruefstatus": "ungeprueft"},
+    {"id": "heda_fleisch", "stufe": 2, "text": "Хедас жижиг яй чу кхуссу.", "deutsch": "Хеда wirft das Fleisch in den Topf.", "waren": {"жижиг": "жижиг", "яй": "яй"}, "personen": ["heda"], "quelle": "suppe_aufgaben B2", "pruefstatus": "ungeprueft"},
+    {"id": "heda_loeffel", "stufe": 2, "text": "Хедас Ӏайгаш стол тӀе туьллу.", "deutsch": "Хеда legt die Löffel auf den Tisch.", "waren": {"Ӏайг": "Ӏайгаш"}, "personen": ["heda"], "quelle": "suppe_aufgaben B8", "pruefstatus": "ungeprueft"},
+    {"id": "mama_teller", "stufe": 2, "text": "Нанас бошхепаш чу чорпа ютту.", "deutsch": "Mama gießt die Suppe in die Teller.", "waren": {"бошхап": "бошхепаш"}, "personen": ["mutter"], "quelle": "suppe_aufgaben B10", "pruefstatus": "ungeprueft"},
+    {"id": "heda_gemuese", "stufe": 3, "text": "Хедас хох а, жӀонк а, картол а яй чу кхуссу.", "deutsch": "Хеда wirft Zwiebel, Karotte und Kartoffel in den Topf.", "waren": {"хох": "хох", "жӀонк": "жӀонк", "картол": "картол"}, "auch": ["яй"], "personen": ["heda"], "quelle": "suppe_aufgaben B3", "pruefstatus": "ungeprueft"}
+  ]
+}
